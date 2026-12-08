@@ -8,8 +8,6 @@
 
 - 🎓 I am a French student in IT at the [IMT Atlantique](https://www.imt-atlantique.fr/fr).
 - 💼 I'm in apprenticeship.
-- ⚡ I am the owner and developer of [DayMeal](https://apps.apple.com/fr/app/daymeal/id6544802660).
-
 
 ### Connect with me:
 
