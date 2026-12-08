@@ -37,14 +37,6 @@
 
 ---
 
-### 📺 Latest YouTube Videos
-
-<!-- YOUTUBE:START -->
-- [Cracker des mots de passes de fichiers chiffrés!](https://www.youtube.com/watch?v=Eu-5x0tgQ6E)
-<!-- YOUTUBE:END -->
-
----
-
 ![Github stats](https://github-readme-stats.vercel.app/api?username=martinbaumg&theme=highcontrast&show_icons=true&count_private=true)
 
 [DayMeal]: https://apps.apple.com/fr/app/daymeal/id6544802660
